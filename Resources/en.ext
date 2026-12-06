@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>chooseFolder</key>
+	<string>Choose Folder…</string>
+	<key>noFolder</key>
+	<string>No folder selected</string>
+	<key>helpTitle</key>
+	<string>DirList Mac Help</string>
+	<key>openHelp</key>
+	<string>Open help</string>
+	<key>recursive</key>
+	<string>Include subfolders</string>
+	<key>hidden</key>
+	<string>Show hidden items</string>
+	<key>search</key>
+	<string>Search the list</string>
+	<key>clearSearch</key>
+	<string>Clear search</string>
+	<key>stop</key>
+	<string>Stop</string>
+	<key>refresh</key>
+	<string>Refresh</string>
+	<key>name</key>
+	<string>Name</string>
+	<key>path</key>
+	<string>Path</string>
+	<key>extension</key>
+	<string>Extension</string>
+	<key>bytes</key>
+	<string>Bytes</string>
+	<key>modified</key>
+	<string>Last modified</string>
+	<key>reveal</key>
+	<string>Show in Finder</string>
+	<key>copyPath</key>
+	<string>Copy Path</string>
+	<key>collapse</key>
+	<string>Collapse All</string>
+	<key>details</key>
+	<string>Details (%@)</string>
+	<key>exportAll</key>
+	<string>Full list</string>
+	<key>exportMatches</key>
+	<string>Search results only</string>
+	<key>filteredFilename</key>
+	<string>%@-results</string>
+	<key>export</key>
+	<string>Export CSV…</string>
+	<key>unreadable</key>
+	<string>Unreadable items</string>
+	<key>close</key>
+	<string>Close</string>
+	<key>failure</key>
+	<string>Operation failed</string>
+	<key>ok</key>
+	<string>OK</string>
+	<key>searching</key>
+	<string>Searching…</string>
+	<key>noMatches</key>
+	<string>No matches</string>
+	<key>oneMatch</key>
+	<string>1 match</string>
+	<key>manyMatches</key>
+	<string>%@ matches</string>
+	<key>searchTotal</key>
+	<string>%@ out of %@</string>
+	<key>partial</key>
+	<string> · Partial list</string>
+	<key>initial</key>
+	<string>Choose a folder to get started.</string>
+	<key>clipboardError</key>
+	<string>Couldn’t copy the path to the clipboard.</string>
+	<key>revealError</key>
+	<string>Couldn’t locate “%@”. %@</string>
+	<key>select</key>
+	<string>Select</string>
+	<key>save</key>
+	<string>Save</string>
+	<key>stopped</key>
+	<string>Operation stopped.</string>
+	<key>scanning</key>
+	<string>Scanning…</string>
+	<key>reading</key>
+	<string>%@ items read…</string>
+	<key>readingOne</key>
+	<string>1 item read…</string>
+	<key>sorting</key>
+	<string>Sorting %@ items…</string>
+	<key>sortingOne</key>
+	<string>Sorting 1 item…</string>
+	<key>items</key>
+	<string>%@ items</string>
+	<key>oneItem</key>
+	<string>1 item</string>
+	<key>inventory</key>
+	<string>Inventory</string>
+	<key>saved</key>
+	<string>Saved %@</string>
+	<key>type</key>
+	<string>Type</string>
+	<key>sizeBytes</key>
+	<string>Size (bytes)</string>
+	<key>modifiedUTC</key>
+	<string>Last modified (UTC)</string>
+	<key>folder</key>
+	<string>Folder</string>
+	<key>file</key>
+	<string>File</string>
+	<key>guideMarkdown</key>
+	<string># How to use DirList Mac
+
+## Create a list
+
+Click **Choose Folder…** (⌘O), select the folder you want to scan, and confirm. You can also choose a folder on an external drive.
+
+Turn on **Include subfolders** to scan nested folders. Turn it off to list only the top level. **Show hidden items** includes hidden files and folders. Changing either option starts a new scan.
+
+The count at the bottom shows the scan’s progress. Click **Stop** to interrupt it or **Refresh** to scan the folder again. If some items can’t be read, **Details** shows their paths.
+
+## Reopen a saved inventory
+
+In **Choose Folder…**, select **Remember the inventory for this folder** to save the first complete scan in a hidden **.dirlist.sqlite** file. Choosing that folder again opens the saved list with its original scan options. A red **Refresh** button and the last scan date indicate that you’re browsing a saved copy. Click **Refresh** to check the drive. You can search the saved list during the scan. An interrupted or incomplete scan preserves the last complete inventory.
+
+## Browse and sort
+
+Click the arrow beside a folder to expand or collapse it. The list initially sorts by **Extension** in ascending order. Click another column heading to sort by that column. Click the same heading again to reverse the order. Files stay inside their folders.
+
+To return to the top level, right-click the list and choose **Collapse All**. This also collapses nested folders. If you’re searching, click **×** in the search field to return to the tree.
+
+## Search the list
+
+**To find only PDF files, type `.pdf`** in **Search the list**. The leading dot filters by extension: it finds both `report.pdf` and `report.PDF`. Use `.docx` or `.jpg` the same way.
+
+Typing `pdf` searches anywhere in the name, so it can also find `report.pdf.txt`. Typing `*.pdf` searches for a literal asterisk. The leading dot alone is enough for an extension search.
+
+You can also search for part of a name, such as **invoice**. Search uses the list already loaded and ignores case and accents.
+
+To locate a file or folder, right-click its row and choose **Show in Finder**. Finder opens its parent folder and selects the item. This also works in search results.
+
+To copy the full path of a file or folder, right-click its row and choose **Copy Path**. You can paste it as text with **⌘V**. This also works in search results.
+
+Matches appear even inside collapsed folders. Parent folders show the path, and the count tells you how many names match. Click **×** in the field to restore the full list. During a search, open **Export CSV…** and choose **Search results only** to save the matching rows or **Full list** to save everything. Folders shown only to provide context are excluded from the filtered CSV.
+
+## Save the list
+
+Click **Export CSV…**, choose a filename and destination, and confirm. The CSV includes files in collapsed folders and follows the table’s sort order. You can open it in Numbers or Excel. If asked during import, choose UTF-8 and a semicolon as the delimiter.
+
+## Change the language
+
+Click **IT / EN** beside the question mark to switch between Italian and English. The active language appears in bold. The language changes immediately and your choice is saved for the next launch.
+
+## Close help or quit the app
+
+With help in front, press **⌘W** or click the window’s red close button to return to the list. In the main window, **⌘W** closes that window. To quit DirList Mac completely, press **⌘Q**.</string>
+	<key>switchLanguage</key>
+	<string>Switch to Italian</string>
+	<key>rememberInventory</key>
+	<string>Remember the inventory for this folder</string>
+	<key>openingInventory</key>
+	<string>Opening inventory…</string>
+	<key>cachedDate</key>
+	<string>Last scan: %@</string>
+	<key>cachedHint</key>
+	<string>Saved inventory: refresh to check the drive.</string>
+	<key>cacheReadError</key>
+	<string>Couldn’t read the saved inventory. DirList will scan the folder. %@</string>
+	<key>cacheWriteError</key>
+	<string>The list is available. The SQLite inventory could not be saved. %@</string>
+</dict>
+</plist>

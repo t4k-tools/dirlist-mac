@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>chooseFolder</key>
+	<string>Scegli cartella…</string>
+	<key>noFolder</key>
+	<string>Nessuna cartella selezionata</string>
+	<key>helpTitle</key>
+	<string>Guida di DirList Mac</string>
+	<key>openHelp</key>
+	<string>Apri la guida</string>
+	<key>recursive</key>
+	<string>Includi sottocartelle</string>
+	<key>hidden</key>
+	<string>Mostra elementi nascosti</string>
+	<key>search</key>
+	<string>Cerca nell’elenco</string>
+	<key>clearSearch</key>
+	<string>Cancella ricerca</string>
+	<key>stop</key>
+	<string>Interrompi</string>
+	<key>refresh</key>
+	<string>Aggiorna</string>
+	<key>name</key>
+	<string>Nome</string>
+	<key>path</key>
+	<string>Percorso</string>
+	<key>extension</key>
+	<string>Estensione</string>
+	<key>bytes</key>
+	<string>Byte</string>
+	<key>modified</key>
+	<string>Ultima modifica</string>
+	<key>reveal</key>
+	<string>Mostra nel Finder</string>
+	<key>copyPath</key>
+	<string>Copia percorso</string>
+	<key>collapse</key>
+	<string>Comprimi tutto</string>
+	<key>details</key>
+	<string>Dettagli (%@)</string>
+	<key>exportAll</key>
+	<string>Elenco completo</string>
+	<key>exportMatches</key>
+	<string>Solo risultati</string>
+	<key>filteredFilename</key>
+	<string>%@-risultati</string>
+	<key>export</key>
+	<string>Esporta CSV…</string>
+	<key>unreadable</key>
+	<string>Elementi non leggibili</string>
+	<key>close</key>
+	<string>Chiudi</string>
+	<key>failure</key>
+	<string>Operazione non riuscita</string>
+	<key>ok</key>
+	<string>OK</string>
+	<key>searching</key>
+	<string>Ricerca in corso…</string>
+	<key>noMatches</key>
+	<string>Nessuna corrispondenza</string>
+	<key>oneMatch</key>
+	<string>1 corrispondenza</string>
+	<key>manyMatches</key>
+	<string>%@ corrispondenze</string>
+	<key>searchTotal</key>
+	<string>%@ su %@</string>
+	<key>partial</key>
+	<string> · Elenco parziale</string>
+	<key>initial</key>
+	<string>Scegli una cartella per iniziare.</string>
+	<key>clipboardError</key>
+	<string>Impossibile copiare il percorso negli appunti.</string>
+	<key>revealError</key>
+	<string>Impossibile raggiungere «%@». %@</string>
+	<key>select</key>
+	<string>Seleziona</string>
+	<key>save</key>
+	<string>Salva</string>
+	<key>stopped</key>
+	<string>Operazione interrotta.</string>
+	<key>scanning</key>
+	<string>Scansione in corso…</string>
+	<key>reading</key>
+	<string>%@ elementi letti…</string>
+	<key>readingOne</key>
+	<string>1 elemento letto…</string>
+	<key>sorting</key>
+	<string>Ordinamento di %@ elementi…</string>
+	<key>sortingOne</key>
+	<string>Ordinamento di 1 elemento…</string>
+	<key>items</key>
+	<string>%@ elementi</string>
+	<key>oneItem</key>
+	<string>1 elemento</string>
+	<key>inventory</key>
+	<string>Inventario</string>
+	<key>saved</key>
+	<string>Salvato %@</string>
+	<key>type</key>
+	<string>Tipo</string>
+	<key>sizeBytes</key>
+	<string>Dimensione (byte)</string>
+	<key>modifiedUTC</key>
+	<string>Ultima modifica (UTC)</string>
+	<key>folder</key>
+	<string>Cartella</string>
+	<key>file</key>
+	<string>File</string>
+	<key>guideMarkdown</key>
+	<string># Come usare DirList Mac
+
+## Creare un elenco
+
+Premi **Scegli cartella…** (⌘O), seleziona la cartella da esaminare e conferma. Puoi scegliere anche una cartella su un disco esterno.
+
+Attiva **Includi sottocartelle** per esaminare anche il contenuto delle cartelle annidate. Disattiva questa opzione per limitare la scansione al primo livello. **Mostra elementi nascosti** include anche i file e le cartelle nascosti. Cambiare un’opzione avvia una nuova scansione.
+
+Durante la lettura puoi seguire il conteggio in basso o premere **Interrompi**. Premi **Aggiorna** per rileggere la cartella. Se alcuni elementi sono illeggibili, il pulsante **Dettagli** mostra i percorsi interessati.
+
+## Riaprire un inventario salvato
+
+In **Scegli cartella…**, attiva **Ricorda l’inventario di questa cartella** per salvare la prima scansione completa nel file nascosto **.dirlist.sqlite**. Quando scegli di nuovo la cartella, DirList mostra l’elenco salvato con le opzioni originali. Il pulsante **Aggiorna** rosso e la data indicano che stai consultando una copia salvata. Premi **Aggiorna** per controllare il disco. Puoi cercare nella copia durante la scansione. Una scansione incompleta o interrotta conserva l’ultimo inventario completo.
+
+## Esplorare e ordinare
+
+Premi la freccia accanto a una cartella per aprire o richiudere il ramo. All’apertura l’elenco è ordinato per **Estensione**, in ordine crescente. Clicca su un’altra intestazione per ordinare secondo quella colonna. Un altro clic sulla stessa intestazione inverte l’ordine. I file restano nella propria cartella.
+
+Per tornare al primo livello dell’albero, fai clic destro nell’elenco e scegli **Comprimi tutto**. Il comando richiude anche le sottocartelle aperte. Se stai cercando, premi **×** nel campo di ricerca per tornare all’albero.
+
+## Cercare nell’elenco
+
+**Per trovare solo i PDF, scrivi `.pdf`** nel campo **Cerca nell’elenco**. Il punto iniziale filtra per estensione: trovi `relazione.pdf` e `relazione.PDF`. Lo stesso vale per `.docx` o `.jpg`.
+
+Se scrivi `pdf`, cerchi quelle lettere in qualsiasi punto del nome: tra i risultati può comparire anche `relazione.pdf.txt`. Se scrivi `*.pdf`, DirList cerca anche l’asterisco come carattere letterale. Per filtrare per estensione basta il punto.
+
+Puoi anche cercare una parte del nome, ad esempio **preventivo**. La ricerca usa l’elenco già caricato e ignora le differenze tra maiuscole, minuscole e accenti.
+
+Per raggiungere un file o una cartella, fai clic destro sulla sua riga e scegli **Mostra nel Finder**. Il Finder apre la cartella che contiene l’elemento e lo seleziona. Il comando funziona anche sui risultati della ricerca.
+
+Per copiare il percorso completo di un file o di una cartella, fai clic destro sulla riga e scegli **Copia percorso**. Puoi incollarlo come testo con **⌘V**, anche quando hai scelto la riga dai risultati di ricerca.
+
+I risultati appaiono anche se il ramo era chiuso. Le cartelle superiori mostrano il percorso e il conteggio indica quanti nomi corrispondono. Premi **×** nel campo per tornare all’elenco completo. Durante una ricerca, apri **Esporta CSV…** e scegli **Solo risultati** per salvare le righe corrispondenti oppure **Elenco completo** per salvare tutto. Le cartelle mostrate solo per indicare il percorso sono escluse dal CSV filtrato.
+
+## Salvare l’elenco
+
+Al termine premi **Esporta CSV…**, scegli il nome e la destinazione e conferma. Il CSV comprende anche i file nei rami chiusi e segue l’ordine della tabella. Puoi aprirlo con Numbers o Excel. Se richiesto durante l’importazione, scegli UTF-8 e il punto e virgola come separatore.
+
+## Cambiare lingua
+
+Premi **IT / EN** accanto al punto interrogativo per passare da italiano a inglese o viceversa. La lingua attiva è in grassetto. La lingua cambia subito e viene ricordata al riavvio.
+
+## Chiudere la guida o l’app
+
+Con la guida in primo piano, premi **⌘W** oppure fai clic sul pulsante rosso della finestra per tornare all’elenco. Lo stesso comando nella finestra principale chiude quella finestra. Per uscire completamente da DirList Mac, premi **⌘Q**.</string>
+	<key>switchLanguage</key>
+	<string>Passa all’inglese</string>
+	<key>rememberInventory</key>
+	<string>Ricorda l’inventario di questa cartella</string>
+	<key>openingInventory</key>
+	<string>Apertura inventario…</string>
+	<key>cachedDate</key>
+	<string>Ultima scansione: %@</string>
+	<key>cachedHint</key>
+	<string>Inventario salvato: aggiorna per verificare il disco.</string>
+	<key>cacheReadError</key>
+	<string>Impossibile leggere l’inventario salvato. DirList esegue una scansione. %@</string>
+	<key>cacheWriteError</key>
+	<string>Elenco disponibile. Impossibile salvare l’inventario SQLite. %@</string>
+</dict>
+</plist>
