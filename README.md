@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Resources/DirList.png" alt="DirList Mac icon" width="160" height="160">
+</p>
+
 # DirList Mac
 
 DirList Mac turns a folder on your Mac or an external drive into a searchable file list. Browse the folder tree, reveal a file in Finder, or export the whole inventory to a CSV.
